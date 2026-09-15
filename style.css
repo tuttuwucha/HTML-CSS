@@ -1,0 +1,16 @@
+body{
+    background-color: grey;
+    
+}
+p{
+    font-style: italic;
+    font-size: 40px;
+}
+h1{
+    font-weight: bold;
+    color: black;
+    margin: 3%;
+}
+ul{
+    font-size: 30px;
+}
