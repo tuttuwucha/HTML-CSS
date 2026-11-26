@@ -30,8 +30,7 @@ header{
     top: 0;
     background-color: #4f536d;
     padding: 15px 40px;
-    display: block;
-    width: 100%;
+    display: block;    width: 100%;
     z-index: 41;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
 }
